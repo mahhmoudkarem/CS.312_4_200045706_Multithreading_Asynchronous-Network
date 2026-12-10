@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>StudentManagementSystem.ClientApp</RootNamespace>
+    <AssemblyName>StudentManagementSystem.Client</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- UI helpers shared with the main application (same source files, compiled into this project) -->
+    <Compile Include="..\StudentManagementSystem.WinForms\Helpers\Theme.cs" Link="Shared\Theme.cs" />
+    <Compile Include="..\StudentManagementSystem.WinForms\Helpers\Ui.cs" Link="Shared\Ui.cs" />
+    <Compile Include="..\StudentManagementSystem.WinForms\Helpers\UiThread.cs" Link="Shared\UiThread.cs" />
+    <Compile Include="..\StudentManagementSystem.WinForms\Controls\CardPanel.cs" Link="Shared\CardPanel.cs" />
+    <Compile Include="..\StudentManagementSystem.WinForms\Controls\WeeklyTimetableGrid.cs" Link="Shared\WeeklyTimetableGrid.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\StudentManagementSystem.Core\StudentManagementSystem.Core.csproj" />
+    <ProjectReference Include="..\StudentManagementSystem.Network\StudentManagementSystem.Network.csproj" />
+  </ItemGroup>
+
+</Project>

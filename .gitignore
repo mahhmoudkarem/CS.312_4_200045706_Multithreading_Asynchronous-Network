@@ -1,0 +1,12 @@
+# Build output
+bin/
+obj/
+# Visual Studio
+.vs/
+*.user
+*.suo
+# Runtime
+logs/
+# Local settings that may contain credentials (the committed appsettings.json uses Windows authentication)
+appsettings.Development.json
+appsettings.Local.json
