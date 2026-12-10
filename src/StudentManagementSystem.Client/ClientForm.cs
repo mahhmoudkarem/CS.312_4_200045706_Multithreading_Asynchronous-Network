@@ -35,7 +35,7 @@ public class ClientForm : Form
 
     private CancellationTokenSource? _connectCts;
     private bool _connecting;
-    private bool _loggedIn;
+    private bool _loggedIn; 
     private bool _closing;
 
     public ClientForm()
